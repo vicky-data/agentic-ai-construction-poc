@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+backend/app/data/*.xlsx
+backend/app/data/*.pdf
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project
+start.bat
+kill-port
