@@ -5,23 +5,25 @@ __pycache__/
 venv/
 .venv/
 .env
-backend/app/data/*.xlsx
-backend/app/data/*.pdf
+*.xlsx
+*.pdf
 
 # Node
 node_modules/
 dist/
-dist-ssr/
 *.local
-.npm
-.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
 
 # IDEs
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# Project
-start.bat
-kill-port
+# OS
+.DS_Store
+Thumbs.db
+
+# Deployment artifacts
+Trivik/
